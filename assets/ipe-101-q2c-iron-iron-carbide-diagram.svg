@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1000" height="690" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker></defs>
+<text x="450.0" y="30.0" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">Iron–Iron Carbide (Fe–Fe₃C) Equilibrium Diagram</text>
+<rect x="90.0" y="60.0" width="700.4" height="500.0" rx="0" fill="none" stroke="#222222" stroke-width="2"/>
+<line x1="85.0" y1="560.0" x2="90.0" y2="560.0" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="564.0" font-size="12" text-anchor="end" fill="#111111">0</text>
+<line x1="85.0" y1="497.5" x2="90.0" y2="497.5" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="501.5" font-size="12" text-anchor="end" fill="#111111">200</text>
+<line x1="85.0" y1="435.0" x2="90.0" y2="435.0" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="439.0" font-size="12" text-anchor="end" fill="#111111">400</text>
+<line x1="85.0" y1="372.5" x2="90.0" y2="372.5" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="376.5" font-size="12" text-anchor="end" fill="#111111">600</text>
+<line x1="85.0" y1="310.0" x2="90.0" y2="310.0" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="314.0" font-size="12" text-anchor="end" fill="#111111">800</text>
+<line x1="85.0" y1="247.5" x2="90.0" y2="247.5" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="251.5" font-size="12" text-anchor="end" fill="#111111">1000</text>
+<line x1="85.0" y1="185.0" x2="90.0" y2="185.0" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="189.0" font-size="12" text-anchor="end" fill="#111111">1200</text>
+<line x1="85.0" y1="122.5" x2="90.0" y2="122.5" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="126.5" font-size="12" text-anchor="end" fill="#111111">1400</text>
+<line x1="85.0" y1="60.0" x2="90.0" y2="60.0" stroke="#222222" stroke-width="1.5"/>
+<text x="81.0" y="64.0" font-size="12" text-anchor="end" fill="#111111">1600</text>
+<line x1="90.0" y1="560.0" x2="90.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="90.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">0</text>
+<line x1="195.0" y1="560.0" x2="195.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="195.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">1</text>
+<line x1="300.0" y1="560.0" x2="300.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="300.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">2</text>
+<line x1="405.0" y1="560.0" x2="405.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="405.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">3</text>
+<line x1="510.0" y1="560.0" x2="510.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="510.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">4</text>
+<line x1="615.0" y1="560.0" x2="615.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="615.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">5</text>
+<line x1="720.0" y1="560.0" x2="720.0" y2="565.0" stroke="#222222" stroke-width="1.5"/>
+<text x="720.0" y="579.0" font-size="12" text-anchor="middle" fill="#111111">6</text>
+<text x="169.8" y="596.0" font-size="12" text-anchor="middle" fill="#b03a2e" font-weight="bold">0.76</text>
+<text x="314.7" y="596.0" font-size="12" text-anchor="middle" fill="#b03a2e" font-weight="bold">2.14</text>
+<text x="541.5" y="596.0" font-size="12" text-anchor="middle" fill="#b03a2e" font-weight="bold">4.3</text>
+<text x="790.4" y="596.0" font-size="12" text-anchor="middle" fill="#b03a2e" font-weight="bold">6.67</text>
+<line x1="169.8" y1="332.8" x2="169.8" y2="560.0" stroke="#aaaaaa" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="314.7" y1="201.6" x2="314.7" y2="560.0" stroke="#aaaaaa" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="541.5" y1="201.6" x2="541.5" y2="560.0" stroke="#aaaaaa" stroke-width="1.2" stroke-dasharray="5,4"/>
+<polyline points="90.0,79.4 145.7,93.4 541.5,201.6 790.4,176.6" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="90.0,79.4 99.5,93.4" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="99.5,93.4 90.0,124.4" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="90.0,124.4 107.8,93.4" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="107.8,93.4 314.7,201.6" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="99.5,93.4 145.7,93.4" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="314.7,201.6 790.4,201.6" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="90.0,275.0 169.8,332.8" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="169.8,332.8 314.7,201.6" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="90.0,275.0 92.3,332.8" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="92.3,332.8 90.5,560.0" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<polyline points="92.3,332.8 790.4,332.8" fill="none" stroke="#0b4f9e" stroke-width="2.4"/>
+<circle cx="169.8" cy="332.8" r="4" fill="#d62728" stroke="#d62728" stroke-width="1.5"/>
+<circle cx="314.7" cy="201.6" r="4" fill="#d62728" stroke="#d62728" stroke-width="1.5"/>
+<circle cx="541.5" cy="201.6" r="4" fill="#d62728" stroke="#d62728" stroke-width="1.5"/>
+<circle cx="107.8" cy="93.4" r="4" fill="#d62728" stroke="#d62728" stroke-width="1.5"/>
+<text x="321.0" y="114.0" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Liquid (L)</text>
+<text x="231.8" y="142.8" font-size="13" text-anchor="middle" fill="#111111">L + γ</text>
+<text x="195.0" y="220.2" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Austenite (γ)</text>
+<text x="118.3" y="318.7" font-size="13" text-anchor="middle" fill="#111111">α + γ</text>
+<text x="260.1" y="304.6" font-size="13" text-anchor="middle" fill="#111111">γ + Fe₃C</text>
+<text x="426.0" y="273.4" font-size="13" text-anchor="middle" fill="#111111">γ + Ledeburite</text>
+<text x="667.5" y="273.4" font-size="13" text-anchor="middle" fill="#111111">Fe₃C + Ledeburite</text>
+<text x="132.0" y="72.0" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">δ-ferrite (δ)</text>
+<line x1="128.0" y1="68.0" x2="93.7" y2="91.2" stroke="#555555" stroke-width="1" marker-end="url(#ar)"/>
+<text x="195.0" y="352.9" font-size="13" text-anchor="start" fill="#111111" font-weight="bold">Ferrite (α)</text>
+<line x1="191.0" y1="348.9" x2="91.3" y2="360.0" stroke="#555555" stroke-width="1" marker-end="url(#ar)"/>
+<text x="630.0" y="148.0" font-size="13" text-anchor="start" fill="#111111">L + Fe₃C</text>
+<line x1="640.0" y1="154.0" x2="678.0" y2="195.9" stroke="#555555" stroke-width="1" marker-end="url(#ar)"/>
+<text x="132.0" y="401.8" font-size="12" text-anchor="middle" fill="#111111">α +</text>
+<text x="132.0" y="417.8" font-size="12" text-anchor="middle" fill="#111111">Pearlite</text>
+<text x="242.2" y="401.8" font-size="12" text-anchor="middle" fill="#111111">Pearlite +</text>
+<text x="242.2" y="417.8" font-size="12" text-anchor="middle" fill="#111111">Cementite</text>
+<text x="426.0" y="401.8" font-size="12" text-anchor="middle" fill="#111111">Pearlite + Cementite +</text>
+<text x="426.0" y="417.8" font-size="12" text-anchor="middle" fill="#111111">Transformed ledeburite</text>
+<text x="667.5" y="401.8" font-size="12" text-anchor="middle" fill="#111111">Cementite +</text>
+<text x="667.5" y="417.8" font-size="12" text-anchor="middle" fill="#111111">Transformed ledeburite</text>
+<text x="144.6" y="304.6" font-size="13" text-anchor="start" fill="#b03a2e" font-weight="bold">A₃</text>
+<text x="214.0" y="278.8" font-size="13" text-anchor="end" fill="#b03a2e" font-weight="bold">Acm</text>
+<text x="783.0" y="324.8" font-size="13" text-anchor="end" fill="#b03a2e" font-weight="bold">A₁ (727 °C)</text>
+<text x="175.8" y="326.8" font-size="14" text-anchor="start" fill="#d62728" font-weight="bold">S</text>
+<text x="547.5" y="218.6" font-size="14" text-anchor="start" fill="#d62728" font-weight="bold">C</text>
+<text x="320.7" y="218.6" font-size="14" text-anchor="start" fill="#d62728" font-weight="bold">E</text>
+<line x1="790.4" y1="93.4" x2="798.4" y2="93.4" stroke="#222222" stroke-width="1.5"/>
+<text x="802.4" y="97.4" font-size="13" text-anchor="start" fill="#111111">1493 °C  peritectic</text>
+<line x1="790.4" y1="124.4" x2="798.4" y2="124.4" stroke="#222222" stroke-width="1.5"/>
+<text x="802.4" y="128.4" font-size="13" text-anchor="start" fill="#111111">1394 °C</text>
+<line x1="790.4" y1="201.6" x2="798.4" y2="201.6" stroke="#222222" stroke-width="1.5"/>
+<text x="802.4" y="205.6" font-size="13" text-anchor="start" fill="#111111">1147 °C  eutectic</text>
+<line x1="790.4" y1="275.0" x2="798.4" y2="275.0" stroke="#222222" stroke-width="1.5"/>
+<text x="802.4" y="279.0" font-size="13" text-anchor="start" fill="#111111">912 °C</text>
+<line x1="790.4" y1="332.8" x2="798.4" y2="332.8" stroke="#222222" stroke-width="1.5"/>
+<text x="802.4" y="336.8" font-size="13" text-anchor="start" fill="#111111">727 °C  eutectoid</text>
+<text x="818.4" y="450.0" font-size="13" text-anchor="middle" fill="#111111" transform="rotate(-90 818.35 450.0)">Cementite, Fe₃C (6.67 % C)</text>
+<line x1="90.0" y1="615.0" x2="314.7" y2="615.0" stroke="#222222" stroke-width="1.5" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<text x="202.4" y="634.0" font-size="13" text-anchor="middle" fill="#111111" font-weight="bold">Steels (up to 2.14 % C)</text>
+<line x1="314.7" y1="615.0" x2="790.4" y2="615.0" stroke="#222222" stroke-width="1.5" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<text x="552.5" y="634.0" font-size="13" text-anchor="middle" fill="#111111" font-weight="bold">Cast irons (2.14 – 6.67 % C)</text>
+<text x="440.2" y="668.0" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold">Carbon content (weight % C)</text>
+<text x="25.0" y="310.0" font-size="15" text-anchor="middle" fill="#111111" font-weight="bold" transform="rotate(-90 25 310.0)">Temperature (°C)</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyYmMzMWU3ZS0xYjFlLTQ1MWUtYjEyZC04OTQxODQ5OTkzZTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIcX19JKTNQ+88VRMVpCHbIAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4ODZkYmM5NC01M2UwLTRkNmYtODBmMy1hZTc2MzI2ZWQwZTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNof4RJT8cdYvNYQLDR79kRzwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzgX2PrKpHmjdHAm48/yusTdNL8Lb2kZ2qr5XERZAdAekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaF13KUmeRAGS8YmsohuodacAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOwRN2nNOAUSNo2cYEkNkguQLpJyzo/1Qw5G5EU/DNPHZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GShuZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJiYzMxZTdlLTFiMWUtNDUxZS1iMTJkLTg5NDE4NDk5OTNlNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjY4YmZjOTMwLTIwYzQtNDVhMS04NzQyLWFkYzExYWI4Mjg1MnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDOBfY+sqkeaN0cCbjz/K6xN00vwtvaRnaqvlcRFkB0B6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggCyLoHS7ZB8WJP+zEVPxbhTY+bBeKPrNe+6qO/LIY51+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+Mmvrd63J5YuDVIeu2veQUF1vHUesCsEk9YHutbGdWp0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFbk7kKWU1OEcoEHFwbPU24GRvsDTarH6SVmTSrYKs4BFzp9OX8ikMuXRqgVGT6FV3yBYXxmSi3GDoqb0VBJ9LI=</c2pa:manifest></metadata></svg>
