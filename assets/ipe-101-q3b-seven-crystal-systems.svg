@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 600" width="1020" height="600" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1020" height="600" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker></defs>
+<text x="510.0" y="30.0" font-size="18" text-anchor="middle" fill="#111111" font-weight="bold">The seven crystal systems (unit cells)</text>
+<line x1="130.0" y1="160.0" x2="210.0" y2="160.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="130.0" y1="160.0" x2="130.0" y2="80.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="130.0" y1="160.0" x2="100.0" y2="182.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="100.0" y1="182.0" x2="180.0" y2="182.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="100.0" y1="182.0" x2="100.0" y2="102.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="130.0" y1="80.0" x2="210.0" y2="80.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="130.0" y1="80.0" x2="100.0" y2="102.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="100.0" y1="102.0" x2="180.0" y2="102.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="210.0" y1="160.0" x2="210.0" y2="80.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="210.0" y1="160.0" x2="180.0" y2="182.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="180.0" y1="182.0" x2="180.0" y2="102.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="210.0" y1="80.0" x2="180.0" y2="102.0" stroke="#222222" stroke-width="1.8"/>
+<text x="155.0" y="210.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Cubic</text>
+<text x="155.0" y="228.0" font-size="13" text-anchor="middle" fill="#111111">a = b = c</text>
+<text x="155.0" y="245.0" font-size="13" text-anchor="middle" fill="#111111">α = β = γ = 90°</text>
+<line x1="380.0" y1="170.0" x2="450.0" y2="170.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="380.0" y1="170.0" x2="380.0" y2="65.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="380.0" y1="170.0" x2="350.0" y2="192.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="350.0" y1="192.0" x2="420.0" y2="192.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="350.0" y1="192.0" x2="350.0" y2="87.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="380.0" y1="65.0" x2="450.0" y2="65.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="380.0" y1="65.0" x2="350.0" y2="87.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="350.0" y1="87.0" x2="420.0" y2="87.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="450.0" y1="170.0" x2="450.0" y2="65.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="450.0" y1="170.0" x2="420.0" y2="192.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="420.0" y1="192.0" x2="420.0" y2="87.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="450.0" y1="65.0" x2="420.0" y2="87.0" stroke="#222222" stroke-width="1.8"/>
+<text x="400.0" y="220.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Tetragonal</text>
+<text x="400.0" y="238.0" font-size="13" text-anchor="middle" fill="#111111">a = b ≠ c</text>
+<text x="400.0" y="255.0" font-size="13" text-anchor="middle" fill="#111111">α = β = γ = 90°</text>
+<line x1="640.0" y1="170.0" x2="745.0" y2="170.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="640.0" y1="170.0" x2="640.0" y2="105.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="640.0" y1="170.0" x2="596.0" y2="200.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="596.0" y1="200.0" x2="701.0" y2="200.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="596.0" y1="200.0" x2="596.0" y2="135.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="640.0" y1="105.0" x2="745.0" y2="105.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="640.0" y1="105.0" x2="596.0" y2="135.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="596.0" y1="135.0" x2="701.0" y2="135.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="745.0" y1="170.0" x2="745.0" y2="105.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="745.0" y1="170.0" x2="701.0" y2="200.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="701.0" y1="200.0" x2="701.0" y2="135.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="745.0" y1="105.0" x2="701.0" y2="135.0" stroke="#222222" stroke-width="1.8"/>
+<text x="670.5" y="228.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Orthorhombic</text>
+<text x="670.5" y="246.0" font-size="13" text-anchor="middle" fill="#111111">a ≠ b ≠ c</text>
+<text x="670.5" y="263.0" font-size="13" text-anchor="middle" fill="#111111">α = β = γ = 90°</text>
+<line x1="900.0" y1="175.0" x2="966.0" y2="163.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="900.0" y1="175.0" x2="910.0" y2="105.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="900.0" y1="175.0" x2="866.0" y2="207.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="866.0" y1="207.0" x2="932.0" y2="195.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="866.0" y1="207.0" x2="876.0" y2="137.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="910.0" y1="105.0" x2="976.0" y2="93.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="910.0" y1="105.0" x2="876.0" y2="137.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="876.0" y1="137.0" x2="942.0" y2="125.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="966.0" y1="163.0" x2="976.0" y2="93.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="966.0" y1="163.0" x2="932.0" y2="195.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="932.0" y1="195.0" x2="942.0" y2="125.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="976.0" y1="93.0" x2="942.0" y2="125.0" stroke="#222222" stroke-width="1.8"/>
+<text x="916.0" y="235.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Rhombohedral (Trigonal)</text>
+<text x="916.0" y="253.0" font-size="13" text-anchor="middle" fill="#111111">a = b = c</text>
+<text x="916.0" y="270.0" font-size="13" text-anchor="middle" fill="#111111">α = β = γ ≠ 90°</text>
+<line x1="150.0" y1="430.0" x2="230.0" y2="430.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="150.0" y1="430.0" x2="174.0" y2="358.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="150.0" y1="430.0" x2="110.0" y2="456.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="110.0" y1="456.0" x2="190.0" y2="456.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="110.0" y1="456.0" x2="134.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="174.0" y1="358.0" x2="254.0" y2="358.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="174.0" y1="358.0" x2="134.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="134.0" y1="384.0" x2="214.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="230.0" y1="430.0" x2="254.0" y2="358.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="230.0" y1="430.0" x2="190.0" y2="456.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="190.0" y1="456.0" x2="214.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="254.0" y1="358.0" x2="214.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<text x="170.0" y="484.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Monoclinic</text>
+<text x="170.0" y="502.0" font-size="13" text-anchor="middle" fill="#111111">a ≠ b ≠ c</text>
+<text x="170.0" y="519.0" font-size="13" text-anchor="middle" fill="#111111">α = γ = 90° ≠ β</text>
+<line x1="630.0" y1="430.0" x2="720.0" y2="420.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="630.0" y1="430.0" x2="652.0" y2="364.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="630.0" y1="430.0" x2="592.0" y2="460.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="592.0" y1="460.0" x2="682.0" y2="450.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="592.0" y1="460.0" x2="614.0" y2="394.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="652.0" y1="364.0" x2="742.0" y2="354.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="652.0" y1="364.0" x2="614.0" y2="394.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="614.0" y1="394.0" x2="704.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="720.0" y1="420.0" x2="742.0" y2="354.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="720.0" y1="420.0" x2="682.0" y2="450.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="682.0" y1="450.0" x2="704.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="742.0" y1="354.0" x2="704.0" y2="384.0" stroke="#222222" stroke-width="1.8"/>
+<text x="656.0" y="488.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Triclinic</text>
+<text x="656.0" y="506.0" font-size="13" text-anchor="middle" fill="#111111">a ≠ b ≠ c</text>
+<text x="656.0" y="523.0" font-size="13" text-anchor="middle" fill="#111111">α ≠ β ≠ γ ≠ 90°</text>
+<line x1="442.0" y1="445.0" x2="416.0" y2="462.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="442.0" y1="365.0" x2="416.0" y2="382.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="442.0" y1="445.0" x2="442.0" y2="365.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="416.0" y1="462.1" x2="364.0" y2="462.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="416.0" y1="382.1" x2="364.0" y2="382.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="416.0" y1="462.1" x2="416.0" y2="382.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="364.0" y1="462.1" x2="338.0" y2="445.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="364.0" y1="382.1" x2="338.0" y2="365.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="364.0" y1="462.1" x2="364.0" y2="382.1" stroke="#222222" stroke-width="1.8"/>
+<line x1="338.0" y1="445.0" x2="364.0" y2="427.9" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="338.0" y1="365.0" x2="364.0" y2="347.9" stroke="#222222" stroke-width="1.8"/>
+<line x1="338.0" y1="445.0" x2="338.0" y2="365.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="364.0" y1="427.9" x2="416.0" y2="427.9" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="364.0" y1="347.9" x2="416.0" y2="347.9" stroke="#222222" stroke-width="1.8"/>
+<line x1="364.0" y1="427.9" x2="364.0" y2="347.9" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="416.0" y1="427.9" x2="442.0" y2="445.0" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<line x1="416.0" y1="347.9" x2="442.0" y2="365.0" stroke="#222222" stroke-width="1.8"/>
+<line x1="416.0" y1="427.9" x2="416.0" y2="347.9" stroke="#222222" stroke-width="1.8" stroke-dasharray="5,4"/>
+<text x="390.0" y="492.8" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Hexagonal</text>
+<text x="390.0" y="510.8" font-size="13" text-anchor="middle" fill="#111111">a = b ≠ c</text>
+<text x="390.0" y="527.8" font-size="13" text-anchor="middle" fill="#111111">α = β = 90°, γ = 120°</text>
+<text x="850.0" y="430.0" font-size="14" text-anchor="middle" fill="#111111" font-weight="bold">Key to symbols</text>
+<text x="850.0" y="452.0" font-size="13" text-anchor="middle" fill="#111111">a, b, c = edge lengths</text>
+<text x="850.0" y="471.0" font-size="13" text-anchor="middle" fill="#111111">α = angle between b and c</text>
+<text x="850.0" y="490.0" font-size="13" text-anchor="middle" fill="#111111">β = angle between a and c</text>
+<text x="850.0" y="509.0" font-size="13" text-anchor="middle" fill="#111111">γ = angle between a and b</text>
+<text x="850.0" y="528.0" font-size="13" text-anchor="middle" fill="#111111">dashed lines = hidden edges</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmYmU2ZGY4NS01NWM3LTQzZDItODNjZC00MTJmZjEyMmNjN2UAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEo9cfkGFYbwqZ5/2c/eRbgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmNjhmZDJkZS1hMzBiLTQ1MDgtYjI5MS0yMWEyZTQ5N2I3NjlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNosjjL4Ib3tdgiZf9O/UrPxQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggRkSKYMJBq3FqkWroAiUpNB2sr44ZIAjxspkTVPN0KBikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBCjh/6Os4CRPl+CHrshYhUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIG2Ik+WHPul+4HkiZ2/zXbx4Aw+RLiNiznBbTK1oKC+KZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GS50Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmZiZTZkZjg1LTU1YzctNDNkMi04M2NkLTQxMmZmMTIyY2M3ZS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjZlNDFhMDBiLTU2YzMtNGFjNC05NGY1LTI2MmFjNjRiY2EwNXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBGRIpgwkGrcWqRaugCJSk0HayvjhkgCPGymRNU83QoGKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggIckIAb7paLJEjxvHCOz8W8Q19M8Xm2Wq8rz+bNVvWdaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+bxqufd4haNdCxcfy+48daC4C8sq++VvjR0TJcFyHYx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGGG0lVTj+u4McV090OJCzVQoMFzj14wCmTZKXAZPQmydkMELxZA3/tOyiL9KrGj8Wt4Zby8UaWl90LaK0yiCR8=</c2pa:manifest></metadata></svg>
